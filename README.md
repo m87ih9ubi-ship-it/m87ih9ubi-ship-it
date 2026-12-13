@@ -1,6 +1,6 @@
 # Hi, I'm Mahmoud Nabeih
 
-I'm a web developer based in Egypt. I build websites and web apps with HTML, CSS, and JavaScript, and I'm interested in how AI can be used on the web.
+I'm a web developer based in Egypt and a second-year Egyptian Baccalaureate student on the engineering and computer science track. I build websites and web apps with HTML, CSS, and JavaScript, and I'm interested in how AI can be used on the web.
 
 ## Projects
 
