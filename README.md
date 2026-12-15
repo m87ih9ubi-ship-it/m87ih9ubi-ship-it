@@ -14,4 +14,4 @@ I'm a web developer based in Egypt and a second-year Egyptian Baccalaureate stud
 - **ZAD Store (زاد)**: An Arabic online bookstore with book categories, prices in EGP, and a shopping cart. [Live site](https://zad-store1.vercel.app)
 - **Study Platform (منصة مذاكرة)**: A study site for the second year of the Egyptian Baccalaureate, with 24 subjects, 380 lessons and practice questions. [Live site](https://study-site-blush.vercel.app)
 
-[Portfolio](https://portfolio-eosin-five-52.vercel.app/) · [البورتفوليو بالعربي](https://portfolio-eosin-five-52.vercel.app/ar/)
+[Portfolio](https://portfolio-eosin-five-52.vercel.app/) · [البورتفوليو بالعربي](https://portfolio-eosin-five-52.vercel.app/ar/) · [LinkedIn](https://www.linkedin.com/in/mahmoud-nabeih-457476308/)
